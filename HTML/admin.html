@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 Library Admin Dashboard</h1>
+    <nav>
+      <ul>
+        <li><a href=📖"#books">Manage Books</a></li>
+        <li><a href=📚"#users">Manage Users</a></li>
+        <li><a href=⚖️"#borrowed">Borrowed Records</a></li>
+        <li><a href=📖"login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="books">
+      <h2>📖 Manage Books</h2>
+      <form id="addBookForm">
+        <input type="text" placeholder="Book Title" required />
+        <input type="text" placeholder="Author" required />
+        <button type="submit">Add Book</button>
+      </form>
+      <ul id="bookList"></ul>
+    </section>
+
+    <section id="users">
+      <h2>👥 Manage Users</h2>
+      <ul>
+        <li>User1 - user1@example.com</li>
+        <li>User2 - user2@example.com</li>
+        <!-- Add dynamic user list here -->
+      </ul>
+    </section>
+
+    <section id="borrowed">
+      <h2>📋 Borrowed Records</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Book</th>
+            <th>Date Borrowed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>User1</td>
+            <td>The Alchemist</td>
+            <td>2025-07-30</td>
+          </tr>
+          <!-- Add dynamic records here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+  <button><a href="Logout">Logout</a></button>
+</body>
+</html>

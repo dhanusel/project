@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+header {
+  background-color: #004080;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+main {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+  display: block;
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #004080;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0066cc;
+}
+    </div>
+    <div class="card">
+      <img src="the book of names.jpg" alt="" />
+      <div class="test">
+        <h1>📖Library</h1>
+        <p>
+          LMS are software applications designed to automate and manage various library operations. 
+        </p>
+        <button>open</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.jpeg" alt="" />
+      <div class="test">
+        <h1>Library⚖️</h1>
+        <p>
+          Modern LMS often offer features like barcode scanning, online catalogs (OPACs), and integration with other library systems. 
+        </p>
+        <button>open</button>
+      </div>
+    </div>
+    </div>
+    
+  </body>
+</html>

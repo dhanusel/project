@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Gallery</title>
+  <link rel="stylesheet" href="style-gallery.css">
+</head>
+<body>
+    <style>
+        body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fffaf0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #add8e6;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.photo img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #ffe4e1;
+  text-align: center;
+  padding: 20px;
+}
+    </style>
+  <header>
+    <h1>🎉 Birthday Photo Gallery</h1>
+    <nav>
+      <a href=Home</a>
+      <a href=Wishes</a>
+    </nav>
+  </header>
+
+  <main class="gallery">
+    <div class="photo"><img src="download (4).jpeg" alt="Cake cutting"></div>
+    <div class="photo"><img src="download (5).jpeg" alt="Friends cheering"></div>
+    <div class="photo"><img src="download (6).jpeg" alt="Decorations"></div>
+    <div class="photo"><img src="" alt="Group photo"></div>
+    <img src="download (3).jpeg"></img>
+    <!-- Add more images as needed -->
+  </main>
+
+  <footer>
+    <p>Captured memories. Cherished moments. 💖</p>
+  </footer>
+</body>
+</html>
